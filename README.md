@@ -43,6 +43,15 @@ Built an end-to-end ETL pipeline on a 3,400-row fashion sales dataset — cleane
 
 ---
 
+### 🏥 Healthcare Analytics — Hospital Readmission Prediction
+> Python · Pandas · SciPy · Scikit-learn · A/B Testing · Chart.js · GitHub Pages
+
+Analyzed 99,493 diabetic patient records from 130 US hospitals to predict 30-day readmission risk. Conducted A/B testing with chi-square statistical significance (p≈0) revealing medication changes increase readmission by 1.3%. Built a logistic regression model improving recall from 2% to 47% using class imbalance handling.
+
+🔗 **[Live Dashboard](https://pranathi1812.github.io/healthcare-analytics/dashboard/)** · **[GitHub](https://github.com/pranathi1812/healthcare-analytics)**
+
+---
+
 ### 🧠 AI Dependence Analysis Dashboard
 > Power BI · MySQL · JavaScript · Chart.js · TOGAF
 
@@ -64,22 +73,3 @@ Full backend booking system with microservices architecture, containerized with 
 🏅 Automation Foundation Learning Program (Capgemini)
 
 ---
-<!--
-## 📊 GitHub Stats
-
-![Pranathi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pranathi1812&show_icons=true&theme=tokyonight)
-
-
-**pranathi1812/pranathi1812** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
